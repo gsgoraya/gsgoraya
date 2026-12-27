@@ -5,11 +5,11 @@
 </picture>
 </p>
 
-I take products from idea to live: the architecture, the build, the infrastructure and the launch. My work runs from order flow auctions on Ethereum to AI agents that act inside online stores, neural networks that race each other, and hardware-isolated computing.
+I'm a software architect with nearly 20 years of experience. I take products from idea to live: the architecture, the build, the infrastructure and the launch. My work runs from order flow auctions on Ethereum to AI agents that act inside online stores, neural networks that race each other, and hardware-isolated computing.
 
-**Open to remote architect and principal engineer roles.** Based in Chandigarh, India. I work New York and European hours.
+**Open to remote architect and principal engineer roles.** Based in Chandigarh, India. I work Asian, European or New York hours.
 
-[Website](https://gagangoraya.com) · [LinkedIn](https://www.linkedin.com/in/gagan-goraya) · [X](https://x.com/GaganSGoraya) · [Telegram](https://t.me/gagan_s_goraya)
+[Email](mailto:gsgoraya@gmail.com) · [Website](https://gagangoraya.com) · [LinkedIn](https://www.linkedin.com/in/gagan-goraya) · [X](https://x.com/GaganSGoraya) · [Telegram](https://t.me/gagan_s_goraya)
 
 ## Building now
 
@@ -45,14 +45,14 @@ flowchart LR
 
 - Reinforcement learning environment with a PPO baseline, seeded tracks and configurable rewards.
 - Drivers make 15 decisions a second from ray distances, sight lines, yaw rate and sideslip.
-- Open-source PyTorch SDK, plus runners that let players train on their own machines.
-- Live streamed races with time trials, pit stops and replays.
+- Open-source [PyTorch SDK](https://github.com/NeuroPrix/neuroprix-sdk), plus runners that let players train on their own machines.
+- Live streamed races with time trials, pit stops and replays. [Watch my driver lose by 0.01 seconds](https://www.youtube.com/watch?v=UgDuZZa65cw).
 
 ## Also built
 
 | Product | What it does | Role |
 | --- | --- | --- |
-| [Teeify](https://teeify.xyz) | Confidential computing for AI agents on AWS Nitro Enclaves. Rust egress proxy that ends TLS inside the enclave, reproducible Nix builds, and proofs anyone can check | Founder and lead architect |
+| [Teeify](https://teeify.xyz) | Working prototype: confidential computing for AI agents on AWS Nitro Enclaves. Rust egress proxy that ends TLS inside the enclave, reproducible Nix builds, and proofs anyone can check | Founder and lead architect |
 | [HiveSense](https://hivesense.co) | Renders a real Shopify storefront, finds where it loses sales, and ranks the fixes by recoverable revenue | Co-founder and lead architect |
 | [Smart Checkout Widgets](https://smartcheckoutwidgets.com) | Checkout rules and thank-you page widgets for every Shopify plan | Co-founder |
 | [Cart Rocket](https://cartrocket.dev) | Links that fill the cart, apply the discount and go straight to checkout | Co-founder |
@@ -84,15 +84,16 @@ Built smart contracts and the front end for an Ethereum product that paid open-s
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | TypeScript and JavaScript (15 years), Go (4+), Solidity (4+), Rust (2+), Python |
+| **Languages** | TypeScript and JavaScript (15 years), Go (4+), Solidity (4+), Rust (2+), Python, PHP |
+| **Front end** | React, Remix, Shopify Hydrogen |
 | **AI** | MCP, multi-step agents, RAG, evaluation, PyTorch, PPO |
 | **Blockchain** | Order flow auctions, MEV, EVM internals, Reth and Geth, ERC-4337 |
 | **Confidential computing** | AWS Nitro Enclaves, remote attestation, KMS key sealing, reproducible Nix builds |
-| **E-commerce** | Shopify apps, Hydrogen, WooCommerce, checkout and pricing |
+| **E-commerce** | Shopify apps, WooCommerce, checkout and pricing |
 | **Infrastructure** | AWS CDK, PostgreSQL, pgvector, Redis, Docker |
 
 ## How I work
 
 I direct AI coding agents and own what they can't: how the pieces fit together, anything that touches money or customer data, and the final yes before it goes live.
 
-**Have something hard to build?** [Message me on LinkedIn](https://www.linkedin.com/in/gagan-goraya).
+**Hiring, or have something hard to build?** [Email me](mailto:gsgoraya@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/gagan-goraya).
