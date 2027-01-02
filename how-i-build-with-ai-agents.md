@@ -1,6 +1,6 @@
 # How I build with AI agents
  
-Agentmatica is an AI chat agent for online stores. Two of us own the code; I own the chat pipeline, training and the widget. Of the 898 commits in the main app, about half carry an agent co-author line, from Claude Code or Cursor. The real share is higher.
+Agentmatica is an AI chat agent for online stores. I designed and built it. My business partner runs it now, and makes smaller changes with AI coding agents. Of the 898 commits in the main app, about half carry an agent co-author line, from Claude Code or Cursor. The real share is higher.
  
 ## From idea to live
  
